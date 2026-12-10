@@ -5,7 +5,7 @@
 Dosimetria da pena: circunstâncias judiciais do art. 59 do Código Penal e crimes em espécie na primeira e na segunda fase. Estudo jurisprudencial unificado do Supremo Tribunal Federal e do Superior Tribunal de Justiça.
 
 **Autor:** Domingos José de Souza Lima Júnior
-**Data:** Atualizado em 26 de outubro de 2026
+**Data:** Atualizado em 10 de dezembro de 2026
 
 ## Arquivo
 
